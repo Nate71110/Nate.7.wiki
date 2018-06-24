@@ -1,0 +1,1 @@
+Welcome to the Nate.7 wiki! To keep notes. tHE CHANCES OF SOUTH KOREA MAKING THE SECOND ROUND OF WORLD CUP IS 5%
